@@ -13,10 +13,9 @@ def solve_input_p1(input_file):
     for i in range(len(breaks)-1):
         start = breaks[i]+1
         end = breaks[i+1]
-        #print(start, end)
         regions.append(lines[start:end])
 
-    print(regions)
+    
 
     return 0
 
