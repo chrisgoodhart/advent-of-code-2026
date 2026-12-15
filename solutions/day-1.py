@@ -27,17 +27,17 @@ def solve_input_p2(input_file):
     return counts[0] * counts[1] * counts[2]
 
 def main():
-    TEST_INPUT_FILE=r"C:\Users\christopher.goodhart\Documents\Git\advent-of-code-2026\inputs\day-1-test-input.txt"
-    INPUT_FILE=r"C:\Users\christopher.goodhart\Documents\Git\advent-of-code-2026\inputs\day-1-real-input.txt"
+    TEST_INPUT_FILE=r"..\inputs\day-1-test-input.txt"
+    INPUT_FILE=r"..\inputs\day-1-real-input.txt"
     test_answer_p1 = solve_input_p1(TEST_INPUT_FILE)
     print("Test answer p1: ", test_answer_p1)
     real_answer_p1 = solve_input_p1(INPUT_FILE)
     print("Real answer p1: ", real_answer_p1)
 
     test_answer_p2 = solve_input_p2(TEST_INPUT_FILE)
-    print("Test answer p1: ", test_answer_p2)
+    print("Test answer p2: ", test_answer_p2)
     real_answer_p2 = solve_input_p2(INPUT_FILE)
-    print("Real answer p1: ", real_answer_p2)
+    print("Real answer p2: ", real_answer_p2)
 
 if __name__ == "__main__":
     main()
